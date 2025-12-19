@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #0f1115;
+    color: #ffffff;
+}
+
+.app {
+    padding: 20px;
+}
+
+.date {
+    text-align: center;
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1c1f26;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.percent {
+    font-weight: bold;
+}
+
+.low { color: #ff4d4d; }
+.mid { color: #f5c542; }
+.high { color: #4caf50; }
+
+.footer {
+    margin-top: 25px;
+    padding: 15px;
+    background: #16181d;
+    border-radius: 14px;
+}
+
+.hint {
+    opacity: 0.7;
+    margin-bottom: 6px;
+}
+
+.focus {
+    font-size: 18px;
+    font-weight: bold;
+}
